@@ -30,9 +30,9 @@
 
 ## Product Preview
 
-<!-- TODO: README용 서비스 화면 캡처 추가 — 메인 서비스, 백테스팅, AI/퀀트 대시보드 중 2~3장 -->
+![SISC 서비스 홈 화면](assets/readme/service-preview.png)
 
-현재 저장소에는 README에 사용할 수 있는 서비스 화면 캡처를 확인하지 못했습니다. 대표 화면이 준비되면 위 위치에 2~3장을 추가해 서비스의 사용 모습을 보여 주세요.
+게시판, 출석 관리, 퀀트봇, 주식 베팅, 백테스팅과 마이페이지를 하나의 서비스 안에서 제공합니다.
 
 ## Our Team
 
@@ -78,15 +78,7 @@
 
 ### System Architecture
 
-```mermaid
-flowchart LR
-    user["SISC 구성원 · 관리자"] --> frontend["Frontend\nReact · Vite"]
-    frontend --> backend["Backend API\nSpring Boot"]
-    backend --> db[("PostgreSQL")]
-    backend --> redis[("Redis")]
-    ai["AI / Quant Pipeline\nPython"] --> db
-    market["금융 데이터 · LLM 등\n외부 연동"] --> ai
-```
+![SISC 시스템 아키텍처](assets/readme/system-architecture.png)
 
 <details>
 <summary><b>Backend</b></summary>
